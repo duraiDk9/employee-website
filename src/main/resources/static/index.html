@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c2a">
+  <title>Employee Directory</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="/" aria-label="Peopleboard home"><span class="brand-mark">P</span> peopleboard</a><span class="secure"><span></span> Team workspace</span></header>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">PEOPLE OPERATIONS</p><h1>Good teams<br>start with <em>good details.</em></h1><p class="intro">Keep your employee directory up to date. Add a teammate below and their details will appear in your roster.</p><div class="note"><span class="note-icon">✳</span><span>One clear place for the people who make it happen.</span></div></div>
+      <section class="form-card" aria-labelledby="form-title">
+        <div class="card-heading"><div><p class="eyebrow">NEW RECORD</p><h2 id="form-title">Add an employee</h2></div><span class="step">01 <i>/ 01</i></span></div>
+        <p class="card-subtitle">Fill in the details to create a directory entry.</p>
+        <form id="employee-form">
+          <label for="name">Full name <span>*</span></label><input id="name" name="name" placeholder="e.g. Jordan Lee" autocomplete="name" maxlength="120" required>
+          <label for="email">Work email <span>*</span></label><input id="email" name="email" type="email" placeholder="jordan@company.com" autocomplete="email" maxlength="190" required>
+          <div class="field-row"><div><label for="department">Department <span>*</span></label><input id="department" name="department" placeholder="e.g. Design" maxlength="100" required></div><div><label for="jobTitle">Job title <span>*</span></label><input id="jobTitle" name="jobTitle" placeholder="e.g. Product designer" maxlength="100" required></div></div>
+          <button type="submit"><span>Add to directory</span><span aria-hidden="true">↗</span></button>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+          <p class="privacy"><span aria-hidden="true">▣</span> Employee details are saved securely to your company database.</p>
+        </form>
+      </section>
+    </section>
+    <section class="directory"><div class="directory-head"><div><p class="eyebrow">YOUR TEAM</p><h2>Employee directory</h2></div><span id="employee-count" class="count">Loading…</span></div><div id="employee-list" class="employee-list"><p class="empty">Loading employee records…</p></div></section>
+    <footer><span>peopleboard</span><span>People first, always.</span></footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
